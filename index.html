@@ -47,6 +47,48 @@
     font-size: 14px;
     opacity: 0.8;
  }
+
+form {
+  margin-top: 30px;
+  padding: 24px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.10);
+}
+
+form h2 {
+  color: #ff9f43;
+  margin-top: 0;
+}
+
+form label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+form button {
+  margin-top: 12px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #ff4d6d, #ff9f43);
+  color: #1a0f1d;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
 </style>
 </head>
 <body>
@@ -56,13 +98,29 @@
 <p><strong>When : </strong> Dec 24 / poush-9]</p>
 <p><strong>Where : </strong> Emmanuel Kripa Church , Dharan-15</p>
 <p><strong>Dress code : </strong> Casual but warm.</p>
-<a class="button" href="#" onclick="event.preventDefault(); document.getElementById('rsvp').style.display='block'; this.style.display='none';">Yes, I’m coming 😊</a>
-<div id="rsvp" style="display:none; margin-top:12px;
- ">
- <p><strong Great!</strong> Quick RSVP:</p>
-<p><a class="button" href="mailto:you@example.com?subject=Christmas%20Hangout%20—%20Yes">Email “Yes, I’m coming”</a></p>
-<p class="small">Replace the email address—and add the date, time, location.</p>
-</div>
+
+<form action="https://formspree.io/f/xyejdndq" method="POST">
+  <h2>RSVP 🎄</h2>
+
+  <label>Your Name:</label>
+  <input type="text" name="name" required>
+
+  <label>Your Email:</label>
+  <input type="email" name="email" required>
+
+  <label>Will you attend?</label>
+  <select name="attendance" required>
+    <option value="">Choose one</option>
+    <option value="Yes">Yes, I will attend ❤️</option>
+    <option value="No">Sorry, I cannot attend</option>
+  </select>
+
+  <label>Message:</label>
+  <textarea name="message"></textarea>
+
+  <button type="submit">Send RSVP 🎅</button>
+</form>
 </main>
 </body>
 </html>
+
