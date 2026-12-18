@@ -101,16 +101,15 @@ form button {
 
 <form action="https://formspree.io/f/xyejdndq" method="POST">
   <h2>RSVP 🎄</h2>
-<label>Your Name:</label>
-<input type="text" name="name" required>
- <label>Your Email (Optional):</label>
-<input type="email" name="email">
- 
-  <label>Will you attend?</label>
-  <select name="attendance" required>
-     <label>Your Name:</label>
+
+  <label>Your Name (Required):</label>
   <input type="text" name="name" required>
 
+  <label>Your Email (Optional):</label>
+  <input type="email" name="email">
+
+  <label>Will you attend?</label>
+  <select name="attendance" required>
     <option value="">Choose one</option>
     <option value="Yes">Yes, I will attend ❤️</option>
     <option value="No">Sorry, I cannot attend</option>
@@ -121,6 +120,8 @@ form button {
 
   <button type="submit">Send RSVP 🎅</button>
 </form>
+
+
 </main>
 </body>
 </html>
