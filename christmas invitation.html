@@ -1,0 +1,69 @@
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>You’re Invited — Christmas Hangout</title>
+<style>
+ :root { color-scheme: dark light; }
+ body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: radial-gradient(circle at top, #1b2a3b, #0b1220 65%, #070a12);
+    color: #fff;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+ }
+ main {
+    width: min(720px, 100%);
+    padding: 28px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.12);
+ }
+ h1 {
+    font-size: clamp(40px, 6vw, 64px);
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+ }
+ p {
+    margin: 0 0 14px;
+    line-height: 1.6;
+    opacity: 0.95;
+ }
+ .button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff4d6d, #ff9f43);
+    color: #1a0f1d;
+    font-weight: 700;
+    text-decoration: none;
+ }
+ .small {
+    font-size: 14px;
+    opacity: 0.8;
+ }
+</style>
+</head>
+<body>
+<main>
+<h1>You’re Invited 🎄</h1>
+<p><strong>Christmas Hangout</strong> — bring warm vibes, not just gifts.</p>
+<p><strong>When:</strong> & time]</p>
+<p><strong>Where:</strong></p>
+<p><strong>Dress code:</strong> Ugly sweater optional.</p>
+<a class="button" href="#" onclick="event.preventDefault(); document.getElementById('rsvp').style.display='block'; this.style.display='none';">Yes, I’m coming 😊</a>
+<div id="rsvp" style="display:none; margin-top:12px;
+ ">
+ <p><strong Great!</strong> Quick RSVP:</p>
+<p><a class="button" href="mailto:you@example.com?subject=Christmas%20Hangout%20—%20Yes">Email “Yes, I’m coming”</a></p>
+<p class="small">Replace the email address—and add the date, time, location.</p>
+</div>
+</main>
+</body>
+</html>
+``` अब `you@example.com` लाई आफ्नो email मा change गर्नुहोस्, अनि When/Where भर्नुहोस्। त्यति भए पुग्यो— share गर्ने link चाहियो भने, पछि GitHub Pages मा राख्न पनि सिकाइदिन्छु।
