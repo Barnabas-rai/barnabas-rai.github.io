@@ -1,52 +1,90 @@
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>You’re Invited — Pre-Christmas </title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're Invited — Pre-Christmas</title>
+
 <style>
- :root { color-scheme: dark light; }
- body {
-    margin: 0;
-    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-    background: radial-gradient(circle at top, #1b2a3b, #0b1220 65%, #070a12);
-    color: #fff;
-    min-height: 100vh;
-    display: grid;
-    place-items: center;
-    padding: 24px;
- }
- main {
-    width: min(720px, 100%);
-    padding: 28px;
-    border-radius: 24px;
-    background: rgba(255,255,255,0.08);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255,255,255,0.12);
- }
- h1 {
-    font-size: clamp(40px, 6vw, 64px);
-    margin: 0 0 8px;
-    letter-spacing: -0.02em;
- }
- p {
-    margin: 0 0 14px;
-    line-height: 1.6;
-    opacity: 0.95;
- }
- .button {
-    display: inline-block;
-    margin-top: 8px;
-    padding: 12px 18px;
-    border-radius: 999px;
-    background: linear-gradient(90deg, #ff4d6d, #ff9f43);
-    color: #1a0f1d;
-    font-weight: 700;
-    text-decoration: none;
- }
- .small {
-    font-size: 14px;
-    opacity: 0.8;
- }
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(circle at top, #1b2a3b, #0b1220 65%, #070a12);
+  color: white;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+/* OPENING COVER */
+#cover {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cover-card {
+  width: min(500px, 100%);
+  padding: 45px 25px;
+  border: 2px solid #d5ad65;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #173b32, #0c201d);
+  box-shadow: 0 0 35px rgba(255, 215, 120, 0.2);
+}
+
+.cover-card h1 {
+  color: #f5d58b;
+  font-size: 38px;
+}
+
+.cover-card p {
+  line-height: 1.7;
+}
+
+.open-btn {
+  margin-top: 25px;
+  padding: 15px 30px;
+  border: 0;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff4d6d, #ffbd59);
+  color: #25101a;
+  font-weight: bold;
+  font-size: 17px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 180, 80, 0.35);
+}
+
+.open-btn:hover {
+  transform: scale(1.05);
+}
+
+/* INVITATION */
+main {
+  width: min(720px, 100%);
+  margin: 30px auto;
+  padding: 28px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.12);
+  animation: appear 1s ease;
+}
+
+h1 {
+  font-size: clamp(40px, 6vw, 64px);
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
 
 form {
   margin-top: 30px;
@@ -56,7 +94,7 @@ form {
 }
 
 form h2 {
-  color: #ff9f43;
+  color: #ffbd59;
   margin-top: 0;
 }
 
@@ -70,7 +108,6 @@ form input,
 form select,
 form textarea {
   width: 100%;
-  box-sizing: border-box;
   padding: 12px;
   border-radius: 10px;
   border: 1px solid #ccc;
@@ -89,39 +126,74 @@ form button {
   font-weight: bold;
   cursor: pointer;
 }
+
+/* FALLING SNOW */
 .snowflake {
   position: fixed;
-  top: -10px;
+  top: -20px;
   color: white;
-  font-size: 18px;
-  user-select: none;
   pointer-events: none;
+  user-select: none;
   z-index: 9999;
   animation: snowfall linear infinite;
 }
 
 @keyframes snowfall {
   0% {
-    transform: translateY(-10px) rotate(0deg);
+    transform: translateY(-10vh) rotate(0deg);
   }
   100% {
     transform: translateY(110vh) rotate(360deg);
   }
 }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+[hidden] {
+  display: none !important;
+}
 </style>
 </head>
+
 <body>
-<main>
-<h1>You’re Invited 🎄</h1>
-<p><strong>Pre - Christmas party </strong> — Cozy vibes and happy hearts. ❄️</p>
-<p><strong>When : </strong> Dec 24 / poush-9]</p>
-<p><strong>Where : </strong> Emmanuel Kripa Church , Dharan-15</p>
- <p><strong>Time : </strong> 4 pm - 6 pm </p>
-<p><strong>Dress code : </strong> Casual but warm.</p> 
-<p><strong>" Excited about our time together " 😊 </strong> </p> 
+
+<!-- FIRST OPENING SCREEN -->
+<section id="cover">
+  <div class="cover-card">
+    <div style="font-size:55px;">🎄</div>
+    <h1>You're Invited!</h1>
+    <p>A little Christmas surprise is waiting for you.</p>
+    <p>❤️ Merry Christmas ❤️</p>
+
+    <button class="open-btn" onclick="openInvitation()">
+      OPEN YOUR INVITATION ✨
+    </button>
+  </div>
+</section>
+
+<!-- MAIN INVITATION (HIDDEN INITIALLY) -->
+<main id="invitation" hidden>
+
+<h1>You're Invited 🎄</h1>
+
+<p><strong>Pre-Christmas Party</strong> — Cozy vibes and happy hearts. ❄️</p>
+
+<p><strong>When:</strong> Dec 24 / Poush 9</p>
+
+<p><strong>Where:</strong> Emmanuel Kripa Church, Dharan-15</p>
+
+<p><strong>Time:</strong> 4 PM - 6 PM</p>
+
+<p><strong>Dress code:</strong> Casual but warm.</p>
+
+<p><strong>"Excited about our time together" 😊</strong></p>
 
 <form action="https://formspree.io/f/xyejdndq" method="POST">
-  <h2> Please Fill The Details 🎄</h2>
+
+  <h2>Please Fill The Details 🎄</h2>
 
   <label>Your Name (Required):</label>
   <input type="text" name="name" required>
@@ -129,36 +201,45 @@ form button {
   <label>Your Email (Optional):</label>
   <input type="email" name="email">
 
+  <label>Will you attend?</label>
 
-<label>Will you attend?</label>
-<select name="attendance" required>
-  <option value="">Choose one</option>
-  <option value="Yes">Yes, I will attend ❤️</option>
-  <option value="No">Sorry, I cannot attend</option>
-</select>
+  <select name="attendance" required>
+    <option value="">Choose one</option>
+    <option value="Yes">Yes, I will attend ❤️</option>
+    <option value="No">Sorry, I cannot attend</option>
+  </select>
 
   <label>Message:</label>
   <textarea name="message"></textarea>
 
-  <button type="submit">opps click here 🎅</button>
+  <button type="submit">Submit Your Response 🎅</button>
+
 </form>
 
-
 </main>
+
 <script>
-  for (let i = 0; i < 50; i++) {
-    const snow = document.createElement("div");
-    snow.className = "snowflake";
-    snow.innerHTML = "❄";
+/* OPEN INVITATION */
+function openInvitation() {
+  document.getElementById("cover").hidden = true;
+  document.getElementById("invitation").hidden = false;
+  window.scrollTo(0, 0);
+}
 
-    snow.style.left = Math.random() * 100 + "vw";
-    snow.style.animationDuration = (5 + Math.random() * 10) + "s";
-    snow.style.animationDelay = Math.random() * 5 + "s";
-    snow.style.fontSize = (10 + Math.random() * 15) + "px";
+/* FALLING SNOW */
+for (let i = 0; i < 50; i++) {
+  const snow = document.createElement("div");
+  snow.className = "snowflake";
+  snow.textContent = "❄";
 
-    document.body.appendChild(snow);
-  }
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.animationDuration = (5 + Math.random() * 10) + "s";
+  snow.style.animationDelay = Math.random() * 5 + "s";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+
+  document.body.appendChild(snow);
+}
 </script>
+
 </body>
 </html>
-
