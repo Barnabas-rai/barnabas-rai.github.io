@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Christmas Invitation</title>
+<title>Christmas Invitation 🎄</title>
 
 <style>
 * {
@@ -21,35 +21,33 @@ body {
 /* FIRST PAGE */
 
 #cover {
-  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 20px;
   text-align: center;
-  background: #430506;
 }
 
 .cover-card {
   width: min(450px, 100%);
-  padding: 55px 20px;
+  padding: 45px 20px;
   border: 2px solid #fff0d9;
   background: #570609;
 }
 
 .cover-card h1 {
-  font-size: 38px;
-  color: #fff0d9;
+  font-size: 36px;
 }
 
 .open-btn {
-  margin-top: 25px;
-  padding: 16px 28px;
+  margin-top: 22px;
+  padding: 15px 25px;
   background: #fff0d9;
   color: #570609;
   border: none;
   font-weight: bold;
-  font-size: 16px;
+  font-size: 15px;
   letter-spacing: 2px;
   cursor: pointer;
 }
@@ -58,110 +56,135 @@ body {
 
 #invitation {
   display: none;
-  width: min(650px, 94%);
-  height: calc(100svh - 36px);
-  min-height: 580px;
-  margin: 18px auto;
-  padding: 25px 20px 120px;
-  text-align: center;
   position: relative;
+  width: min(650px, 94%);
+  height: calc(100svh - 24px);
+  max-height: 900px;
+  min-height: 0;
+  margin: 12px auto;
+  padding: clamp(15px, 3vh, 28px) 18px 95px;
+  text-align: center;
   overflow: hidden;
   border: 2px solid #fff0d9;
   outline: 1px solid #fff0d9;
-  outline-offset: -10px;
+  outline-offset: -9px;
   background: #570609;
   animation: fadeIn 1s ease;
 }
 
 .invited {
-  font-size: 17px;
-  letter-spacing: 3px;
-  margin-top: 25px;
+  font-size: clamp(13px, 2.5vw, 18px);
+  letter-spacing: 4px;
+  margin: 0;
 }
 
 .christmas {
   font-family: cursive;
   font-style: italic;
-  font-size: clamp(48px, 10vw, 85px);
+  font-size: clamp(48px, 10vw, 88px);
   margin: 5px 0;
   line-height: 1;
 }
 
 .party {
-  font-size: clamp(30px, 7vw, 48px);
-  margin: 0 0 20px;
+  font-size: clamp(30px, 7vw, 50px);
+  margin: 0 0 clamp(12px, 2vh, 22px);
 }
 
 .description {
-  font-size: 15px;
+  font-family: Arial, sans-serif;
+  font-size: clamp(12px, 2.5vw, 16px);
   line-height: 1.5;
-  max-width: 450px;
-  margin: 0 auto 15px;
+  max-width: 470px;
+  margin: 0 auto;
 }
 
 .year {
-  font-size: 24px;
-  margin: 15px 0 10px;
+  font-size: clamp(20px, 4vw, 27px);
+  margin: clamp(12px, 2vh, 20px) 0 10px;
+}
+
+.date-row {
+  width: min(430px, 95%);
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 2px solid #fff0d9;
+  border-bottom: 2px solid #fff0d9;
+  padding: 8px 0;
+}
+
+.date-row span {
+  font-size: clamp(14px, 3vw, 20px);
+}
+
+.date-row .date {
+  font-size: clamp(28px, 6vw, 38px);
+  padding: 0 15px;
+  border-left: 2px solid #fff0d9;
+  border-right: 2px solid #fff0d9;
 }
 
 .time {
-  font-size: 19px;
-  margin: 12px 0 18px;
+  font-size: clamp(16px, 3vw, 22px);
+  margin: 10px 0 15px;
 }
 
 .venue {
-  font-size: 17px;
+  font-size: clamp(15px, 3vw, 19px);
   line-height: 1.5;
 }
 
 .host {
-  font-size: 18px;
-  margin-top: 15px;
+  font-size: clamp(14px, 3vw, 19px);
+  margin-top: 13px;
 }
 
+/* CHRISTMAS TREES */
+
 .trees {
-  bottom: 0;
-  font-size: 55px;
+  position: absolute;
+  bottom: 48px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  font-size: clamp(35px, 7vw, 65px);
+  opacity: 0.8;
+  pointer-events: none;
 }
 
 .trees span:nth-child(2) {
-  font-size: 115px;
+  font-size: clamp(55px, 10vw, 95px);
 }
 
 .trees span:nth-child(3) {
-  font-size: 85px;
+  font-size: clamp(40px, 8vw, 75px);
 }
 
 /* FEEDBACK BUTTON */
 
 .feedback-area {
-  display: none;
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  width: 100%;
+  z-index: 5;
   text-align: center;
-  margin: 30px auto;
-  padding: 20px;
-}
-
-.feedback-area h2 {
-  font-size: 25px;
-  color: #fff0d9;
 }
 
 .feedback-btn {
-  padding: 15px 28px;
+  padding: 10px 20px;
   background: #fff0d9;
   color: #570609;
-  border: 1px solid #fff0d9;
-  border-radius: 30px;
-  font-size: 15px;
+  border: none;
+  border-radius: 25px;
+  font-size: 13px;
   font-weight: bold;
   letter-spacing: 1px;
   cursor: pointer;
-  transition: 0.3s;
-}
-
-.feedback-btn:hover {
-  background: #e9c99d;
-  transform: scale(1.04);
 }
 
 /* RSVP FORM */
@@ -169,7 +192,7 @@ body {
 #rsvp {
   display: none;
   width: min(600px, 94%);
-  margin: 20px auto 50px;
+  margin: 25px auto 40px;
   padding: 25px;
   background: #570609;
   border: 2px solid #fff0d9;
@@ -180,7 +203,7 @@ body {
 #rsvp h2 {
   text-align: center;
   color: #fff0d9;
-  font-size: 27px;
+  font-size: 26px;
 }
 
 #rsvp p {
@@ -190,14 +213,13 @@ body {
 #rsvp label {
   display: block;
   margin: 17px 0 8px;
-  font-size: 16px;
 }
 
 #rsvp input,
 #rsvp select,
 #rsvp textarea {
   width: 100%;
-  padding: 14px;
+  padding: 13px;
   border-radius: 7px;
   border: 1px solid #d7c8b6;
   background: #fffaf1;
@@ -208,17 +230,16 @@ body {
 #rsvp button {
   display: block;
   margin: 22px auto 0;
-  padding: 14px 30px;
+  padding: 14px 25px;
   background: #fff0d9;
   color: #570609;
   border: none;
   border-radius: 25px;
   font-weight: bold;
-  font-size: 16px;
   cursor: pointer;
 }
 
-/* FALLING SNOW */
+/* SNOW */
 
 .snow {
   position: fixed;
@@ -238,13 +259,14 @@ body {
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(15px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
+
 </style>
 </head>
 
@@ -266,7 +288,7 @@ body {
   </div>
 </section>
 
-<!-- SECOND PAGE: CHRISTMAS INVITATION -->
+<!-- SECOND PAGE -->
 
 <section id="invitation">
 
@@ -310,23 +332,17 @@ body {
     <span>🎄</span>
   </div>
 
-</section>
+  <!-- FEEDBACK BUTTON INSIDE CARD -->
 
-<!-- FEEDBACK BUTTON -->
-
-<section id="feedback" class="feedback-area">
-
-  <h2>We Would Love Your Response ❤️</h2>
-
-  <p>Let us know if you can join us!</p>
-
-  <button class="feedback-btn" onclick="openFeedback()">
-    CLICK FOR FEEDBACK ❤️
-  </button>
+  <div class="feedback-area">
+    <button class="feedback-btn" onclick="openFeedback()">
+      CLICK FOR FEEDBACK ❤️
+    </button>
+  </div>
 
 </section>
 
-<!-- THIRD PAGE: RSVP FORM -->
+<!-- THIRD PAGE: RSVP -->
 
 <section id="rsvp">
 
@@ -339,16 +355,11 @@ body {
     <p>We are excited to celebrate with you!</p>
 
     <label>Your Name (Required):</label>
-    <input
-      type="text"
-      name="name"
-      placeholder="Enter your name"
-      required>
+    <input type="text" name="name"
+      placeholder="Enter your name" required>
 
     <label>Your Email (Optional):</label>
-    <input
-      type="email"
-      name="email"
+    <input type="email" name="email"
       placeholder="Enter your email">
 
     <label>Will You Attend?</label>
@@ -361,11 +372,8 @@ body {
 
     <label>Message:</label>
 
-    <textarea
-      name="message"
-      rows="4"
-      placeholder="Write your message here...">
-    </textarea>
+    <textarea name="message" rows="4"
+      placeholder="Write your message here..."></textarea>
 
     <button type="submit">
       SUBMIT YOUR RESPONSE 🎅
@@ -385,12 +393,10 @@ function openInvitation() {
 
   document.getElementById("invitation").style.display = "block";
 
-  document.getElementById("feedback").style.display = "block";
-
   window.scrollTo(0, 0);
 }
 
-/* OPEN FEEDBACK FORM */
+/* OPEN RSVP */
 
 function openFeedback() {
 
