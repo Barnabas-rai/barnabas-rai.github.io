@@ -2,9 +2,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>You're Invited — Pre-Christmas</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Invitation</title>
 
 <style>
 * {
@@ -13,160 +13,283 @@
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
-  background: radial-gradient(circle at top, #1b2a3b, #0b1220 65%, #070a12);
-  color: white;
-  min-height: 100vh;
-  padding: 24px;
+  background: #430506;
+  color: #fff0d9;
+  font-family: Georgia, serif;
 }
 
-/* OPENING COVER */
+/* FIRST PAGE */
+
 #cover {
-  min-height: 90vh;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 20px;
   text-align: center;
+  background: #430506;
 }
 
 .cover-card {
-  width: min(500px, 100%);
-  padding: 45px 25px;
-  border: 2px solid #d5ad65;
-  border-radius: 25px;
-  background: linear-gradient(145deg, #173b32, #0c201d);
-  box-shadow: 0 0 35px rgba(255, 215, 120, 0.2);
+  width: min(450px, 100%);
+  padding: 55px 20px;
+  border: 2px solid #fff0d9;
+  background: #570609;
 }
 
 .cover-card h1 {
-  color: #f5d58b;
   font-size: 38px;
-}
-
-.cover-card p {
-  line-height: 1.7;
+  color: #fff0d9;
 }
 
 .open-btn {
   margin-top: 25px;
-  padding: 15px 30px;
-  border: 0;
-  border-radius: 30px;
-  background: linear-gradient(90deg, #ff4d6d, #ffbd59);
-  color: #25101a;
+  padding: 16px 28px;
+  background: #fff0d9;
+  color: #570609;
+  border: none;
   font-weight: bold;
-  font-size: 17px;
-  cursor: pointer;
-  box-shadow: 0 0 20px rgba(255, 180, 80, 0.35);
-}
-
-.open-btn:hover {
-  transform: scale(1.05);
-}
-
-/* INVITATION */
-main {
-  width: min(720px, 100%);
-  margin: 30px auto;
-  padding: 28px;
-  border-radius: 24px;
-  background: rgba(255,255,255,0.08);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,0.12);
-  animation: appear 1s ease;
-}
-
-h1 {
-  font-size: clamp(40px, 6vw, 64px);
-  margin: 0 0 8px;
-}
-
-p {
-  margin: 0 0 14px;
-  line-height: 1.6;
-}
-
-form {
-  margin-top: 30px;
-  padding: 24px;
-  border-radius: 18px;
-  background: rgba(255,255,255,0.10);
-}
-
-form h2 {
-  color: #ffbd59;
-  margin-top: 0;
-}
-
-form label {
-  display: block;
-  margin: 15px 0 7px;
-  font-weight: bold;
-}
-
-form input,
-form select,
-form textarea {
-  width: 100%;
-  padding: 12px;
-  border-radius: 10px;
-  border: 1px solid #ccc;
   font-size: 16px;
-  margin-bottom: 10px;
+  letter-spacing: 2px;
+  cursor: pointer;
 }
 
-form button {
-  margin-top: 12px;
-  padding: 13px 22px;
+/* SECOND PAGE */
+
+#invitation {
+  display: none;
+  width: min(650px, 94%);
+  min-height: 1000px;
+  margin: 25px auto;
+  padding: 60px 20px 180px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #fff0d9;
+  background: #570609;
+  outline: 1px solid #fff0d9;
+  outline-offset: -10px;
+  animation: fadeIn 1s ease;
+}
+
+.invited {
+  font-size: 18px;
+  letter-spacing: 4px;
+  margin-top: 70px;
+}
+
+.christmas {
+  font-family: cursive;
+  font-style: italic;
+  font-size: clamp(55px, 12vw, 100px);
+  margin: 15px 0;
+  line-height: 1.1;
+}
+
+.party {
+  font-size: clamp(32px, 8vw, 55px);
+  margin: 0 0 35px;
+}
+
+.description {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin: 0 auto 30px;
+}
+
+.year {
+  font-size: 28px;
+  margin: 25px 0 15px;
+}
+
+.date-row {
+  max-width: 430px;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 2px solid #fff0d9;
+  border-bottom: 2px solid #fff0d9;
+  padding: 12px 0;
+}
+
+.date-row span {
+  font-size: 18px;
+}
+
+.date-row .date {
+  font-size: 38px;
+  padding: 0 18px;
+  border-left: 2px solid #fff0d9;
+  border-right: 2px solid #fff0d9;
+}
+
+.time {
+  font-size: 23px;
+  margin: 18px 0 30px;
+}
+
+.venue {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.host {
+  font-size: 20px;
+  margin-top: 30px;
+}
+
+/* CHRISTMAS DECORATION */
+
+.trees {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  font-size: 75px;
+  pointer-events: none;
+}
+
+.trees span:nth-child(2) {
+  font-size: 115px;
+}
+
+.trees span:nth-child(3) {
+  font-size: 85px;
+}
+
+/* FEEDBACK BUTTON */
+
+.feedback-area {
+  display: none;
+  text-align: center;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.feedback-area h2 {
+  font-size: 25px;
+  color: #fff0d9;
+}
+
+.feedback-btn {
+  padding: 15px 28px;
+  background: #fff0d9;
+  color: #570609;
+  border: 1px solid #fff0d9;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.feedback-btn:hover {
+  background: #e9c99d;
+  transform: scale(1.04);
+}
+
+/* RSVP FORM */
+
+#rsvp {
+  display: none;
+  width: min(600px, 94%);
+  margin: 20px auto 50px;
+  padding: 25px;
+  background: #570609;
+  border: 2px solid #fff0d9;
+  border-radius: 12px;
+  animation: fadeIn 0.7s ease;
+}
+
+#rsvp h2 {
+  text-align: center;
+  color: #fff0d9;
+  font-size: 27px;
+}
+
+#rsvp p {
+  text-align: center;
+}
+
+#rsvp label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 16px;
+}
+
+#rsvp input,
+#rsvp select,
+#rsvp textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 7px;
+  border: 1px solid #d7c8b6;
+  background: #fffaf1;
+  color: #390406;
+  font-size: 16px;
+}
+
+#rsvp button {
+  display: block;
+  margin: 22px auto 0;
+  padding: 14px 30px;
+  background: #fff0d9;
+  color: #570609;
   border: none;
   border-radius: 25px;
-  background: linear-gradient(90deg, #ff4d6d, #ff9f43);
-  color: #1a0f1d;
-  font-size: 16px;
   font-weight: bold;
+  font-size: 16px;
   cursor: pointer;
 }
 
 /* FALLING SNOW */
-.snowflake {
+
+.snow {
   position: fixed;
   top: -20px;
-  color: white;
+  color: #fff0d9;
   pointer-events: none;
-  user-select: none;
-  z-index: 9999;
-  animation: snowfall linear infinite;
+  z-index: 100;
+  animation: fall linear infinite;
 }
 
-@keyframes snowfall {
-  0% {
-    transform: translateY(-10vh) rotate(0deg);
-  }
-  100% {
+@keyframes fall {
+  to {
     transform: translateY(110vh) rotate(360deg);
   }
 }
 
-@keyframes appear {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-[hidden] {
-  display: none !important;
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- FIRST OPENING SCREEN -->
+<!-- FIRST PAGE -->
+
 <section id="cover">
   <div class="cover-card">
     <div style="font-size:55px;">🎄</div>
-    <h1>You're Invited!</h1>
-    <p>A little Christmas surprise is waiting for you.</p>
-    <p>❤️ Merry Christmas ❤️</p>
+
+    <h1>Christmas Invitation</h1>
+
+    <p>A special invitation is waiting for you ❤️</p>
 
     <button class="open-btn" onclick="openInvitation()">
       OPEN YOUR INVITATION ✨
@@ -174,71 +297,170 @@ form button {
   </div>
 </section>
 
-<!-- MAIN INVITATION (HIDDEN INITIALLY) -->
-<main id="invitation" hidden>
+<!-- SECOND PAGE: CHRISTMAS INVITATION -->
 
-<h1>You're Invited 🎄</h1>
+<section id="invitation">
 
-<p><strong>Pre-Christmas Party</strong> — Cozy vibes and happy hearts. ❄️</p>
+  <div class="invited">YOU ARE INVITED TO</div>
 
-<p><strong>When:</strong> Dec 24 / Poush 9</p>
+  <div class="christmas">Christmas</div>
 
-<p><strong>Where:</strong> Emmanuel Kripa Church, Dharan-15</p>
+  <div class="party">EVE PARTY</div>
 
-<p><strong>Time:</strong> 4 PM - 6 PM</p>
+  <p class="description">
+    You are cordially invited to join us for a festive
+    Christmas party filled with laughter, joy,
+    and holiday cheer.
+  </p>
 
-<p><strong>Dress code:</strong> Casual but warm.</p>
+  <div class="year">2026</div>
 
-<p><strong>"Excited about our time together" 😊</strong></p>
+  <div class="date-row">
+    <span>DECEMBER</span>
+    <span class="date">24</span>
+    <span>THU</span>
+  </div>
 
-<form action="https://formspree.io/f/xyejdndq" method="POST">
+  <div class="time">
+    AT 04:00 PM – 06:00 PM
+  </div>
 
-  <h2>Please Fill The Details 🎄</h2>
+  <div class="venue">
+    Emmanuel Kripa Church<br>
+    Dharan-15
+  </div>
 
-  <label>Your Name (Required):</label>
-  <input type="text" name="name" required>
+  <div class="host">
+    Excited about our time together ❤️
+  </div>
 
-  <label>Your Email (Optional):</label>
-  <input type="email" name="email">
+  <div class="trees">
+    <span>🌲</span>
+    <span>🎄</span>
+    <span>🌲</span>
+    <span>🎄</span>
+  </div>
 
-  <label>Will you attend?</label>
+</section>
 
-  <select name="attendance" required>
-    <option value="">Choose one</option>
-    <option value="Yes">Yes, I will attend ❤️</option>
-    <option value="No">Sorry, I cannot attend</option>
-  </select>
+<!-- FEEDBACK BUTTON -->
 
-  <label>Message:</label>
-  <textarea name="message"></textarea>
+<section id="feedback" class="feedback-area">
 
-  <button type="submit">Submit Your Response 🎅</button>
+  <h2>We Would Love Your Response ❤️</h2>
 
-</form>
+  <p>Let us know if you can join us!</p>
 
-</main>
+  <button class="feedback-btn" onclick="openFeedback()">
+    CLICK FOR FEEDBACK ❤️
+  </button>
+
+</section>
+
+<!-- THIRD PAGE: RSVP FORM -->
+
+<section id="rsvp">
+
+  <form
+    action="https://formspree.io/f/xyejdndq"
+    method="POST">
+
+    <h2>Please Fill Your Details 🎄</h2>
+
+    <p>We are excited to celebrate with you!</p>
+
+    <label>Your Name (Required):</label>
+    <input
+      type="text"
+      name="name"
+      placeholder="Enter your name"
+      required>
+
+    <label>Your Email (Optional):</label>
+    <input
+      type="email"
+      name="email"
+      placeholder="Enter your email">
+
+    <label>Will You Attend?</label>
+
+    <select name="attendance" required>
+      <option value="">Choose one</option>
+      <option value="Yes">Yes, I will attend ❤️</option>
+      <option value="No">Sorry, I cannot attend</option>
+    </select>
+
+    <label>Message:</label>
+
+    <textarea
+      name="message"
+      rows="4"
+      placeholder="Write your message here...">
+    </textarea>
+
+    <button type="submit">
+      SUBMIT YOUR RESPONSE 🎅
+    </button>
+
+  </form>
+
+</section>
 
 <script>
+
 /* OPEN INVITATION */
+
 function openInvitation() {
-  document.getElementById("cover").hidden = true;
-  document.getElementById("invitation").hidden = false;
+
+  document.getElementById("cover").style.display = "none";
+
+  document.getElementById("invitation").style.display = "block";
+
+  document.getElementById("feedback").style.display = "block";
+
   window.scrollTo(0, 0);
 }
 
+/* OPEN FEEDBACK FORM */
+
+function openFeedback() {
+
+  const form = document.getElementById("rsvp");
+
+  form.style.display = "block";
+
+  form.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+
+}
+
 /* FALLING SNOW */
-for (let i = 0; i < 50; i++) {
+
+for (let i = 0; i < 55; i++) {
+
   const snow = document.createElement("div");
-  snow.className = "snowflake";
+
+  snow.className = "snow";
+
   snow.textContent = "❄";
 
   snow.style.left = Math.random() * 100 + "vw";
-  snow.style.animationDuration = (5 + Math.random() * 10) + "s";
-  snow.style.animationDelay = Math.random() * 5 + "s";
-  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+
+  snow.style.fontSize =
+    (8 + Math.random() * 15) + "px";
+
+  snow.style.animationDuration =
+    (5 + Math.random() * 9) + "s";
+
+  snow.style.animationDelay =
+    Math.random() * 8 + "s";
 
   document.body.appendChild(snow);
+
 }
+
 </script>
 
 </body>
