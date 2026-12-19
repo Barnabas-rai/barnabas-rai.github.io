@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -70,9 +70,9 @@ body {
   display: none;
   position: relative;
   width: min(650px, 94%);
-  min-height: 680px;
+  min-height: 720px;
   margin: 12px auto;
-  padding: 25px 18px 125px;
+  padding: 30px 18px 155px;
   text-align: center;
   overflow: hidden;
   border: 2px solid #fff0d9;
@@ -159,7 +159,7 @@ body {
 
 .santa-scene {
   position: absolute;
-  bottom: 67px;
+  bottom: 75px;
   left: -150px;
   display: flex;
   align-items: center;
@@ -191,15 +191,27 @@ body {
   }
 }
 
-/* FEEDBACK BUTTON */
+/* CHRISTMAS TREES */
 
-.feedback-area {
+.trees {
   position: absolute;
   bottom: 12px;
   left: 0;
   width: 100%;
+  text-align: center;
+  font-size: 38px;
+  letter-spacing: 12px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* FEEDBACK BUTTON */
+
+.feedback-area {
+  position: relative;
   z-index: 5;
   text-align: center;
+  margin-top: 22px;
 }
 
 .feedback-btn {
@@ -299,8 +311,8 @@ body {
 
   #invitation {
     width: 94%;
-    min-height: 660px;
-    padding: 30px 14px 125px;
+    min-height: 700px;
+    padding: 30px 14px 155px;
     margin: 10px auto;
   }
 
@@ -321,7 +333,12 @@ body {
   }
 
   .santa-scene {
-    bottom: 68px;
+    bottom: 75px;
+  }
+
+  .trees {
+    font-size: 32px;
+    letter-spacing: 9px;
   }
 
   .feedback-btn {
@@ -338,7 +355,7 @@ body {
 
 @media (max-width: 360px) {
   #invitation {
-    min-height: 640px;
+    min-height: 680px;
     padding-left: 10px;
     padding-right: 10px;
   }
@@ -422,9 +439,13 @@ body {
     <span class="reindeer">🦌🦌</span>
     <span class="santa">🎅</span>
   </div>
-<div class="trees"> 🌲 tree, tree, tree 🌲 </div>
+
+  <!-- THREE CHRISTMAS TREES -->
+
+  <div class="trees">🎄🎄🎄</div>
+
   <!-- FEEDBACK BUTTON -->
-<!--
+
   <div class="feedback-area">
     <button class="feedback-btn" onclick="openFeedback()">
       CLICK FOR FEEDBACK ❤️
@@ -434,7 +455,7 @@ body {
 </section>
 
 <!-- THIRD PAGE: RSVP -->
--->
+
 <section id="rsvp">
 
   <form
@@ -524,3 +545,4 @@ for (let i = 0; i < 45; i++) {
 
 </body>
 </html>
+```
